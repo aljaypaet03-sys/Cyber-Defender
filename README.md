@@ -2,17 +2,17 @@
 
 A simple browser-based cyber defense game built with HTML, CSS, and JavaScript.
 
-🌐 Play the Game
+Play the Game
 
 "Play Cyber Defender" (https://aljaypaet03-sys.github.io/Cyber-Defender/)
 
 No installation required. Open the link in your browser and start playing.
 
-🎯 How to Play
+How to Play
 
 Your mission is to defend the system from incoming cyber attackers.
 
-💻 PC Controls
+PC Controls
 
 - W / ↑ — Move Up
 - A / ← — Move Left
@@ -24,7 +24,7 @@ Your mission is to defend the system from incoming cyber attackers.
 
 Use the on-screen controls to move and shoot.
 
-⭐ Features
+Features
 
 - 🎮 Browser-based gameplay
 - 👾 Enemy attackers
@@ -42,7 +42,7 @@ Use the on-screen controls to move and shoot.
 - JavaScript
 - GitHub Pages
 
-👨‍💻 Developer
+Developer
 
 Aljay Paet
 
@@ -50,7 +50,7 @@ Cyber Defender was created as a browser-based game project.
 
 📄 License
 
-This project is licensed under the MIT License.
+This project is licensed under the PROPRIETARY License.
 
 See the ""LICENSE"" (LICENSE) file for the full license text.
 
